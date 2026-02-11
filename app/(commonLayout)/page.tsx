@@ -1,5 +1,5 @@
  
-import Counter from "./ui/counter";
+import Counter from "../ui/counter";
 
 export default function Home() {
   return (
