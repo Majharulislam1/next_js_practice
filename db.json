@@ -1,0 +1,125 @@
+{
+    "$schema": "./node_modules/json-server/schema.json",
+    "products": [
+        {
+            "id": 1,
+            "name": "Wireless Bluetooth Headphones",
+            "category": "Electronics",
+            "description": "Over-ear wireless headphones with noise cancellation and 20-hour battery life.",
+            "price": 79.99,
+            "currency": "USD",
+            "stock": 120,
+            "brand": "SoundMax",
+            "rating": 4.5,
+            "product_image": "https://source.unsplash.com/featured/?wireless-headphones"
+        },
+        {
+            "id": 2,
+            "name": "Smart Fitness Watch",
+            "category": "Wearables",
+            "description": "Water-resistant smartwatch with heart rate monitor and step tracking.",
+            "price": 129.99,
+            "currency": "USD",
+            "stock": 85,
+            "brand": "FitPro",
+            "rating": 4.3,
+            "product_image": "https://source.unsplash.com/featured/?smartwatch"
+        },
+        {
+            "id": 3,
+            "name": "Gaming Mouse",
+            "category": "Accessories",
+            "description": "Ergonomic gaming mouse with customizable RGB lighting and 6 programmable buttons.",
+            "price": 39.99,
+            "currency": "USD",
+            "stock": 200,
+            "brand": "GameTech",
+            "rating": 4.6,
+            "product_image": "https://source.unsplash.com/featured/?gaming-mouse"
+        },
+        {
+            "id": 4,
+            "name": "4K LED Monitor",
+            "category": "Electronics",
+            "description": "27-inch 4K UHD monitor with ultra-thin bezel and HDR support.",
+            "price": 299.99,
+            "currency": "USD",
+            "stock": 60,
+            "brand": "ViewPlus",
+            "rating": 4.7,
+            "product_image": "https://source.unsplash.com/featured/?4k-monitor"
+        },
+        {
+            "id": 5,
+            "name": "Mechanical Keyboard",
+            "category": "Accessories",
+            "description": "Mechanical keyboard with blue switches and white backlight.",
+            "price": 89.99,
+            "currency": "USD",
+            "stock": 150,
+            "brand": "KeyMaster",
+            "rating": 4.4,
+            "product_image": "https://source.unsplash.com/featured/?mechanical-keyboard"
+        },
+        {
+            "id": 6,
+            "name": "Portable Power Bank",
+            "category": "Electronics",
+            "description": "10,000mAh portable power bank with fast charging support.",
+            "price": 24.99,
+            "currency": "USD",
+            "stock": 300,
+            "brand": "ChargeIt",
+            "rating": 4.2,
+            "product_image": "https://source.unsplash.com/featured/?power-bank"
+        },
+        {
+            "id": 7,
+            "name": "Running Shoes",
+            "category": "Footwear",
+            "description": "Lightweight running shoes with breathable mesh and cushioned sole.",
+            "price": 69.99,
+            "currency": "USD",
+            "stock": 140,
+            "brand": "RunFast",
+            "rating": 4.5,
+            "product_image": "https://source.unsplash.com/featured/?running-shoes"
+        },
+        {
+            "id": 8,
+            "name": "Leather Wallet",
+            "category": "Accessories",
+            "description": "Genuine leather wallet with multiple card slots and coin pocket.",
+            "price": 34.99,
+            "currency": "USD",
+            "stock": 180,
+            "brand": "UrbanStyle",
+            "rating": 4.1,
+            "product_image": "https://source.unsplash.com/featured/?leather-wallet"
+        },
+        {
+            "id": 9,
+            "name": "Coffee Maker",
+            "category": "Home Appliances",
+            "description": "Automatic drip coffee maker with programmable timer and 12-cup capacity.",
+            "price": 59.99,
+            "currency": "USD",
+            "stock": 75,
+            "brand": "BrewMaster",
+            "rating": 4.3,
+            "product_image": "https://source.unsplash.com/featured/?coffee-maker"
+        },
+        {
+            "id": 10,
+            "name": "Backpack",
+            "category": "Bags",
+            "description": "Durable laptop backpack with multiple compartments and USB charging port.",
+            "price": 49.99,
+            "currency": "USD",
+            "stock": 110,
+            "brand": "TravelPro",
+            "rating": 4.6,
+            "product_image": "https://source.unsplash.com/featured/?backpack"
+        }
+    ]
+}
